@@ -1,0 +1,31 @@
+# Cache directories
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.codeartsdoer/
+
+# Data files
+data_spa_en/
+wmt16 back/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Only keep code files, ignore all other files
+*.npy
+*.txt
+*.md
+*.sh
